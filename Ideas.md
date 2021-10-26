@@ -3,5 +3,8 @@ API
 - Jours fériés: https://api.gouv.fr/documentation/jours-feries
 
 Data
-- http://gerarddesuresnes.fr/ftp/
+- Gérard
+  - http://gerarddesuresnes.fr/ftp/
+  - http://gerarddesuresnes.fr/christine-et-sandy/
+  - https://archive.org/details/max_fun_radio_star_system
 - Sons marrants (cf streams alerts)
